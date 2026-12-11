@@ -45,11 +45,11 @@
 | 项目 | 简介 |
 | --- | --- |
 | [chatlog_with_sns](https://github.com/dake2482/chatlog_with_sns) | 基于 chatlog 演进的微信工具：补齐微信 4.x 聊天记录 / 朋友圈 / 收藏本地检索，支持 MCP 接入 |
+| [short-drama-downloader](https://github.com/dake2482/short-drama-downloader) | 短剧整季批量下载工具（AI Skill 版）：支持 ReelShort / ShortLineTV，区间下载 / 断点续传 / 封面保存 |
 | [caibao-pailei-v2-public](https://github.com/dake2482/caibao-pailei-v2-public) | 财报排雷 Skill v2：唐门六步排雷法 + 47 条疑点规则库（A 股 / 港股 / 美股） |
 | [hermes-skill-shovel](https://github.com/dake2482/hermes-skill-shovel) | 「铲子」趋势突破量化 Skill：EMA 均线系统 + 箱体突破 + 动量矩阵 + ATR 动态风控 |
 | [humanizer-zh](https://github.com/dake2482/humanizer-zh) | 中文去 AI 味工具：29 种 AI 写作模式检测与改写策略 |
 | [tokenmeter](https://github.com/dake2482/tokenmeter) | 自部署 AI Agent token 用量统计与 Web 看板 |
-| [short-drama-writer](https://github.com/dake2482/short-drama-writer) | 中文短剧编剧与审稿工具：原著分析 → 故事开发 → 剧本写作 → 七维评分 |
 
 ### 📋 项目全景
 
@@ -58,13 +58,13 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [personal-agent](https://github.com/dake2482/personal-agent) | 个人 AI 协作 harness：策略、记忆与项目知识库 |
-| [sol-luna-orchestrator](https://github.com/dake2482/sol-luna-orchestrator) | Codex 双模型编排插件：Sol 管架构验收，Luna 管编码执行 |
+| [claude-geo](https://github.com/dake2482/claude-geo) | GEO（生成式引擎优化）官网诊断插件：7 维度评分、GEO 四层模型、证据台账与 90 天路线图 |
+| [claude-seo-cn](https://github.com/dake2482/claude-seo-cn) | claude-seo 中文增强发行版：上游 v2.5.0 + SimilarWeb 免费数据扩展（27 端点），支持 Claude Code 与 ZCode |
+| [seo-keywords](https://github.com/dake2482/seo-keywords) | 面向英文独立站 / 轻 SaaS 的 SEO 机会词挖掘、SERP 聚类与立项验证 Agent Skill |
+| [lm-fingerprint-skill](https://github.com/dake2482/lm-fingerprint-skill) | 模型指纹检测 Skill：基于 lm-detector/lmfpd，覆盖 64 模型 / 15 家族，自检底层真实模型或给中转站验货 |
 | [model-tree-skill](https://github.com/dake2482/model-tree-skill) | 模型树学习法：把书籍 / 课程 / 文章提炼成收敛于第一原理的知识树 |
 | [feynman-explainer-skill](https://github.com/dake2482/feynman-explainer-skill) | 费曼式概念解释：自动拆解陌生概念、配图并沉淀 Markdown 笔记 |
 | [lixiaolai-style-rewriter](https://github.com/dake2482/lixiaolai-style-rewriter) | 概念驱动的中文文章改写 Skill |
-| [agentbro-skill-manager-lite](https://github.com/dake2482/agentbro-skill-manager-lite) | 轻量本地多 Agent Skill 管理器 |
-| [hermes-openclaw-skill-manager](https://github.com/dake2482/hermes-openclaw-skill-manager) | Hermes 与 OpenClaw 共享 Skill 的可视化管理工具 |
 
 </details>
 
@@ -73,16 +73,11 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [short-drama-skills](https://github.com/dake2482/short-drama-skills) | 中文短剧与漫剧创作技能库 + 七维审稿体系 |
-| [short-drama-downloader](https://github.com/dake2482/short-drama-downloader) | 短剧整季批量下载：区间下载 / 断点续传 / 封面保存 |
-| [pinedrama-workbench](https://github.com/dake2482/pinedrama-workbench) | PineDrama 漫剧工作台：本地浏览、缓存播放、下载、中文源与 AI 字幕 |
-| [gzh-writing-pipeline](https://github.com/dake2482/gzh-writing-pipeline) | 公众号写作流水线：写作 / 标题 / 去 AI 味 / 封面 / 配图 / 发布 6-skill 组合 |
+| [hongguo-dl](https://github.com/dake2482/hongguo-dl) | 红果短剧整剧下载 Agent Skill：给剧名 → 确认第一集 → 批量下载整剧（免登录 1080p），自动拉起 hongguo-web 服务 |
 | [liuxiaopai-rewriter](https://github.com/dake2482/liuxiaopai-rewriter) | 把 Markdown 改写成刘小排风格结构的 Skill |
+| [xiaoyuzhou-transcript](https://github.com/dake2482/xiaoyuzhou-transcript) | 小宇宙播客转写工具 |
 | [shengcai-skill](https://github.com/dake2482/shengcai-skill) | 把 Markdown 草稿改写为生财风格精华帖的 Skill |
 | [youtube-transcript](https://github.com/dake2482/youtube-transcript) | YouTube 字幕下载 Skill：InnerTree API + 反爬绕过 |
-| [zsxq-scraper](https://github.com/dake2482/zsxq-scraper) | 知识星球内容抓取工具 |
-| [dedao-scraper](https://github.com/dake2482/dedao-scraper) | 得到内容抓取工具 |
-| [xiaoyuzhou-transcript](https://github.com/dake2482/xiaoyuzhou-transcript) | 小宇宙播客转写工具 |
 
 </details>
 
@@ -91,21 +86,10 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [market-regime-engine](https://github.com/dake2482/market-regime-engine) | 可审计的美股市场状态（Regime）检测引擎 |
-| [us-stock-checklist](https://github.com/dake2482/us-stock-checklist) | 有据可依的美股研究检查清单 Skill |
 | [stock-quant-analysis](https://github.com/dake2482/stock-quant-analysis) | 美股量化选股：EMA / MACD / KDJ + 量价 + 形态 + 背离检测，自动生成 HTML 报告 |
 | [daily-watchlist](https://github.com/dake2482/daily-watchlist) | AI 算力 / 半导体链投资每日监控工具 |
-| [monitor-feishu-quant-arxiv](https://github.com/dake2482/monitor-feishu-quant-arxiv) | AI 信号飞书日报 + 美股量化 arXiv 摘要推送 |
 | [futu-a6-six-sword](https://github.com/dake2482/futu-a6-six-sword) | 富途 A6 六剑指标计算器与 Codex Skill |
-| [ai-watchlist-feynman-atlas](https://github.com/dake2482/ai-watchlist-feynman-atlas) | 费曼学习法讲解 AI 产业链与上下游关系的手机友好交互网页 |
-| [quant_test](https://github.com/dake2482/quant_test) | Web3 网格交易策略研究与实现 |
-| [quantops-agentic-research](https://github.com/dake2482/quantops-agentic-research) | 本地优先的 Backtrader 量化研究、验证与模拟平台 |
-| [ai-investing-workspace](https://github.com/dake2482/ai-investing-workspace) | AI 投研工作区：pod2wiki + 每日自选 + 多数据源命令层 |
-| [ai-industry-volatility-monitor](https://github.com/dake2482/ai-industry-volatility-monitor) | AI 产业链 219 家公司波动监控与 9 层可视化 |
-| [aicardmap-cleanroom](https://github.com/dake2482/aicardmap-cleanroom) | AI 产业链卡口、技术路线与证据情报图谱 |
 | [atlas-macro-platform](https://github.com/dake2482/atlas-macro-platform) | 宏观研究与 AI 供应链情报平台（clean-room） |
-| [ibkr-position-dashboard](https://github.com/dake2482/ibkr-position-dashboard) | IBKR / 富途本地持仓看板 |
-| [omni-grid-sol-backtest](https://github.com/dake2482/omni-grid-sol-backtest) | SOL 网格策略参数回测（仅研究用途） |
 
 </details>
 
@@ -114,11 +98,8 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| [BlockTime](https://github.com/dake2482/BlockTime) | 以 30 分钟为粒度记录一天时间去向的 iOS 应用（SwiftUI + SwiftData） |
 | [txt-editor](https://github.com/dake2482/txt-editor) | 极简原生 macOS 纯文本编辑器 |
 | [markdown-viewer](https://github.com/dake2482/markdown-viewer) | 零依赖、单文件的本地 Markdown 浏览器 |
-| [flomo-annotation-review](https://github.com/dake2482/flomo-annotation-review) | 基于 Flomo MCP 的本地笔记复习网页 |
-| [cubox-annotation-review](https://github.com/dake2482/cubox-annotation-review) | 按收藏夹复习 Cubox 标注的本地网页 |
 
 </details>
 
